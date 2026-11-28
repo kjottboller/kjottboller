@@ -1,4 +1,4 @@
-<h1 align="center">Привет! Меня зовут Настя</h1>
+# Привет! Меня зовут Настя
 
 ### 🧑‍💻 Обо мне
 
@@ -14,25 +14,25 @@
 
 | Проект | Задача | Инструменты |
 |---|---|---|
-| [Booking reviews](https://github.com/kjottboller/ds-portfolio/tree/main/01_booking_reviews_rating) | Предсказание оценки отеля (Kaggle-соревнование), MAPE ≈ 13.5 % на валидации | pandas, feature engineering, CatBoost |
+| [Booking reviews](https://github.com/kjottboller/ds-portfolio/tree/main/01_booking_reviews_rating) | Предсказание оценки отеля (Kaggle-соревнование) | pandas, feature engineering, CatBoost |
 | [Зарплаты в Data Science](https://github.com/kjottboller/ds-portfolio/tree/main/02_ds_salaries_stat_tests) | Исследование данных HR-агентства и проверка гипотез статистическими тестами | SciPy, statsmodels, seaborn |
 | [Вакансии HeadHunter](https://github.com/kjottboller/ds-portfolio/tree/main/03_hh_vacancies_sql) | Анализ базы вакансий SQL-запросами из Python | PostgreSQL, SQLAlchemy, BeautifulSoup |
 | [Резюме HeadHunter](https://github.com/kjottboller/ds-portfolio/tree/main/04_hh_resume_eda) | Преобразование, очистка и EDA 44 тыс. резюме | pandas, plotly |
-| [Кредитный скоринг (ШИФТ 2025)](https://github.com/kjottboller/ds-portfolio/tree/main/05_credit_scoring_shift) | Предсказание дефолта по займу, 1,2 млн строк — EDA и baseline, в доработке | pandas, scikit-learn |
+| [Кредитный скоринг (ШИФТ 2025)](https://github.com/kjottboller/ds-portfolio/tree/main/05_credit_scoring_shift) | Предсказание дефолта по займу, 1,2 млн строк – EDA и baseline, в доработке | pandas, scikit-learn |
 
-**Школа 21** — [учебные ML-проекты](https://github.com/kjottboller/ds-portfolio/tree/main/school21): линейные модели, валидация, классификация, деревья и ансамбли, снижение размерности.
+**Школа 21** – [учебные ML-проекты](https://github.com/kjottboller/ds-portfolio/tree/main/school21): линейные модели, валидация, классификация, деревья и ансамбли, снижение размерности.
 
 ---
 
 ### 💡 Навыки
 
-**Анализ и подготовка данных** — разведочный анализ (EDA), очистка данных, обработка пропусков и выбросов, конструирование признаков, кодирование категориальных переменных, работа с датами.
+**Анализ и подготовка данных** – разведочный анализ (EDA), очистка данных, обработка пропусков и выбросов, конструирование признаков, кодирование категориальных переменных, работа с датами.
 
-**Статистика** — проверка гипотез: t-тест, критерий Манна-Уитни, ANOVA, Краскела-Уоллиса, хи-квадрат.
+**Статистика** – проверка гипотез: t-тест, критерий Манна-Уитни, ANOVA, Краскела-Уоллиса, хи-квадрат.
 
-**SQL** — JOIN, агрегаты, GROUP BY / HAVING, подзапросы.
+**SQL** – JOIN, агрегаты, GROUP BY / HAVING, подзапросы.
 
-**Машинное обучение** — регрессия и классификация, отложенная выборка и кросс-валидация, случайный лес и градиентный бустинг (CatBoost), метрики MAPE, ROC-AUC, precision / recall / F1.
+**Машинное обучение** – регрессия и классификация, отложенная выборка и кросс-валидация, случайный лес и градиентный бустинг (CatBoost), метрики MAPE, ROC-AUC, precision / recall / F1.
 
 ---
 
@@ -42,5 +42,5 @@
 |---|---|---|
 | **Школа 21** | Data Science | по н.в. |
 | **Skillfactory** | Профессия Data Scientist | по н.в. |
-| **НГТУ** | 19.04.04 — Технология продукции и организация общественного питания (магистратура) | 2022–2024 |
-| **НГТУ** | 38.03.01 — Экономика (бакалавриат) | 2018–2022 |
+| **НГТУ** | 19.04.04 – Технология продукции и организация общественного питания (магистратура) | 2022–2024 |
+| **НГТУ** | 38.03.01 – Экономика (бакалавриат) | 2018–2022 |
