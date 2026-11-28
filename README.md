@@ -2,14 +2,6 @@
 
 <p align="center">
   <b>Data Science</b> · экономист по первому образованию · учусь в Школе 21 и Skillfactory
-</p>
-
-<p align="center">
-  <a href="https://t.me/kjottboller"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://www.kaggle.com/kjottboller"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
-  <a href="https://gitlab.com/kjottboller"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab"></a>
-  <a href="https://vk.com/kjottboller"><img src="https://img.shields.io/badge/VK-0077FF?style=for-the-badge&logo=vk&logoColor=white" alt="VK"></a>
-</p>
 
 ---
 
@@ -17,9 +9,9 @@
 
 Пришла в Data Science из экономики: сначала научилась задавать вопросы к данным, потом — отвечать на них кодом. Сейчас собираю практику на учебных задачах: разведочный анализ, проверка гипотез, SQL и классические модели машинного обучения.
 
-- 🔭 Сейчас: Школа 21 и Skillfactory, направление Data Science
-- 🌱 Углубляюсь в: валидацию моделей, градиентный бустинг, реализацию алгоритмов с нуля
-- 💬 Открыта к: стажировкам, пет-проектам, соревнованиям на Kaggle
+- Сейчас: Школа 21 и Skillfactory, направление Data Science
+- Углубляюсь в: валидацию моделей, градиентный бустинг, реализацию алгоритмов с нуля
+- Открыта к: стажировкам, пет-проектам, соревнованиям на Kaggle
 
 ---
 
@@ -35,36 +27,7 @@
 | [Резюме HeadHunter](https://github.com/kjottboller/ds-portfolio/tree/main/04_hh_resume_eda) | Преобразование, очистка и EDA 44 тыс. резюме | pandas, plotly |
 | [Кредитный скоринг (ШИФТ 2025)](https://github.com/kjottboller/ds-portfolio/tree/main/05_credit_scoring_shift) | Предсказание дефолта по займу, 1,2 млн строк — EDA и baseline, в доработке | pandas, scikit-learn |
 
-**Школа 21** — [учебные ML-проекты](https://github.com/kjottboller/ds-portfolio/tree/main/school21): линейные модели, валидация, классификация, деревья и ансамбли, снижение размерности. Подробности и оговорка об использовании AI-ассистента — в README папки.
-
----
-
-### 🛠 Стек
-
-**Язык и среда**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Работа с данными**
-
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Машинное обучение**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logo=catboost&logoColor=black)
-
-**Визуализация**
-
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+**Школа 21** — [учебные ML-проекты](https://github.com/kjottboller/ds-portfolio/tree/main/school21): линейные модели, валидация, классификация, деревья и ансамбли, снижение размерности.
 
 ---
 
@@ -88,9 +51,3 @@
 | **Skillfactory** | Профессия Data Scientist | по н.в. |
 | **НГТУ** | 19.04.04 — Технология продукции и организация общественного питания (магистратура) | 2022–2024 |
 | **НГТУ** | 38.03.01 — Экономика (бакалавриат) | 2018–2022 |
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kjottboller&style=flat-square&color=blue" alt="Profile views">
-</p>
